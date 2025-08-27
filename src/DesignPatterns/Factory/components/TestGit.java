@@ -8,5 +8,6 @@ public class TestGit {
         String str2 = "Shuks";
         String str3 = "areeb";
         String str4 = "khan";
+        String str6 = "khffan";
     }
 }
